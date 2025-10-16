@@ -1,5 +1,5 @@
 # encoding: utf-8
-# author: utf-8
+# author: gemini-2.5-flash
 # python version: 3.12.8
 
 import os
